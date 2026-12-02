@@ -70,6 +70,7 @@ Join us in building a stronger ecosystem for AI tools by exploring, contributing
 | Best AI To | [Best AI To](https://bestaito.com ) | [Submit](https://bestaito.com/submit-a-ai-tool ) | 12 | 162000 | 
 | Best AI Tools | [Best AI Tools](https://www.startupaitools.com/) | [Submit](https://www.startupaitools.com/) | 10 | 900 | 
 | Beta List | [Beta List](https://betalist.com/) | [Submit](https://betalist.com/submissions/new) | 70 | 180000 | 
+| Botstest | [Botstest](https://botstest.com/) | [Submit](https://botstest.com/submit/) | - | - |
 | BroUseAI | [BroUseAI](https://www.brouseai.com ) | [Submit](https://www.brouseai.com ) | 35 | 31000 | 
 | Buffer Apps | [Buffer Apps](https://www.bufferapps.com ) | [Submit](https://www.bufferapps.com/beta-listing/new) | 11 | 5000 | 
 | ChatGPT demo | [ChatGPT demo](https://chatgptdemo.com/) | [Submit](https://chatgptdemo.com/submit-a-product/) | 30 | 400000 | 
