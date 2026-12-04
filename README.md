@@ -42,6 +42,7 @@ Join us in building a stronger ecosystem for AI tools by exploring, contributing
 | AI Marketing | [AI Marketing](https://aimarketing.directory/) | [Submit](https://aimarketing.directory/submit) | 12 | 9600 | 
 | AI Search | [AI Search](https://ai-search.io) | [Submit](https://ai-search.io/submit) | 10 | 4000 | 
 | AI To Grow | [AI To Grow](https://aitogrow.com) | [Submit](https://aitogrow.com/#send-your-tool) | 15 | 5000 | 
+| AI Tool Dealer | [AI Tool Dealer](https://aitooldealer.com) | [Directory](https://aitooldealer.com/find) | - | - |
 | AI Tool Board | [AI Tool Board](https://aitoolboard.com/) | [Submit](https://aitoolboard.com/submit-ai-tool) | 3 | 7000 | 
 | AI Tool guru | [AI Tool guru](https://aitoolguru.com/) | [Submit](https://aitoolguru.com/submit-ai-tool) | 31 | 27000 | 
 | AI tool hunt | [AI tool hunt](https://www.aitoolhunt.com/) | [Submit](https://www.aitoolhunt.com/addTool) | 22 | 80000 | 
