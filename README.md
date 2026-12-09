@@ -167,6 +167,7 @@ Join us in building a stronger ecosystem for AI tools by exploring, contributing
 | Startup Stash | [Startup Stash](https://startupstash.com/) | [Submit](https://startupstash.com/add-listing/) | 65 | 370000 | 
 | Startup88 | [Startup88](https://startup88.com) | [Submit](https://startup88.typeform.com/to/CRjWqM?typeform-source=startup88.com) | 25 | 300 | 
 | Startups.fyi | [Startups.fyi](https://www.startups.fyi ) | [Submit](https://tally.so/r/3lOGLk) | 25 | 13000 | 
+| Stepthrough AI Tools Directory | [Stepthrough AI Tools Directory](https://ynteractive.com/content/ai-tools) | [Submit](https://ynteractive.com/content/ai-tools/submit) | 51 | - |
 | Super Tools | [Super Tools](https://supertools.therundown.ai/) | [Submit](https://supertools.therundown.ai/submit) | 20 | 380000 | 
 | Synoptica | [Synoptica](https://synoptica.com ) | [Submit](https://synoptica.com/submit-an-ai-tool ) | 17 | 5000 | 
 | Tekpon | [Tekpon](https://tekpon.com/get-listed ) | [Submit](https://tekpon.com/get-listed ) | 54 | 134000 | 
