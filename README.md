@@ -179,6 +179,7 @@ Join us in building a stronger ecosystem for AI tools by exploring, contributing
 | Tool AI | [Tool AI](https://toolai.io) | [Submit](https://toolai.io/en/submit) | 7 | 75000 | 
 | Tool Directory | [Tool Directory](https://tooldirectory.ai ) | [Submit](https://https://tooldirectory.ai/submit-tool) | 50 | 4000 | 
 | Tool Pilot | [Tool Pilot](https://www.toolpilot.ai/) | [Submit](https://www.toolpilot.ai/pages/submit-your-ai-tool) | 51 | 660000 | 
+| Tool Index | [Tool Index](https://toolindex.net/) | [Submit](https://toolindex.net/submit) | 71 |  | 
 | Toolify.ai | [Toolify.ai](https://www.toolify.ai/) | [Submit](https://www.toolify.ai/login?from=%2Fsubmit) | 13 | 340000 | 
 | Toolio AI | [Toolio AI](https://toolio.ai) | [Submit](https://toolio.ai/submit-a-tool) | 34 | 23000 | 
 | Tools AI | [Tools AI](https://toolsai.net/) | [Submit](https://toolsai.net/add-listing/) | 19 | 60000 | 
