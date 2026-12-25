@@ -37,6 +37,7 @@ Join us in building a stronger ecosystem for AI tools by exploring, contributing
 | AI Directory | [AI Directory](https://www.aidirectory.org) | [Submit](https://www.aidirectory.org/user-submit/) | 10 | 5700 | 
 | AI Dude Info | [AI Dude Info](https://www.aiwizard.ai) | [Submit](https://aidude.info/submit-your-tool) | 13 | 84700 | 
 | AI Hunter | [AI Hunter](https://ai-hunter.io/) | [Submit](https://ai-hunter.io/submit-ai-tool/) | 10 | 5000 | 
+| AI Jet | [AI Jet](https://aijet.cc) | [Submit](https://aijet.cc/submit) | 59 |  |
 | AI Lib | [AI Lib](https://ailib.ru/) | [Submit](https://ailib.ru/) | 23 | 119000 | 
 | AI Library | [AI Library](https://library.phygital.plus) | [Submit](https://library.phygital.plus/tool-submission) | 17 | 25000 | 
 | AI Marketing | [AI Marketing](https://aimarketing.directory/) | [Submit](https://aimarketing.directory/submit) | 12 | 9600 | 
