@@ -19,6 +19,7 @@ Join us in building a stronger ecosystem for AI tools by exploring, contributing
 | Name | Link | Submission Link | Domain Rating | Monthly Visits | 
 |---|---|---|---|---|
 |✨ Submit AI Tools | [Submit AI Tools](https://submitaitools.org) | [Submit](https://submitaitools.org/submit-your-ai-tool/) | 61 | 50,000 | 
+| RankInPublic | [RankInPublic](https://rankinpublic.xyz) | [Submit](https://rankinpublic.xyz/agents) | 55 | - |
 | Altern AI | [Altern AI](https://altern.ai ) | [Submit](https://altern.ai/dash/submit) | 28 | 180000 |
 | kiintegration | [kiintegration](https://kiintegration.com/) | [Submit](https://kiintegration.com/) | 0 | - |
 | Backlinkhubs | [Backlinkhubs](https://backlinkhubs.com/) | [Submit](https://backlinkhubs.com/) | 0 | - |
